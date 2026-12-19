@@ -1,1 +1,19 @@
-/* Add CSS Styling */
+.odd-number {
+  background-color: hsl(350, 74%, 77%);
+  font-family: Verdana, "DejaVu Sans", sans-serif;
+}
+
+#color-font {
+  color: #0000ff;
+  font-size: 36px;
+}
+
+.font-size,
+#second-id {
+  font-size: 24px;
+}
+
+#second-id {
+  background-color: hwb(120 63% 6%);
+  font-weight: 700;
+}
